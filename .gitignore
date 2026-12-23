@@ -1,0 +1,5 @@
+results/
+results_quick/
+*.mat
+*.fig
+*.asv
